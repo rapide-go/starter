@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	igo "github.com/rapide-go/inertia"
+	igo "github.com/rapide-go/inertia-go"
 	"github.com/rapide-go/rapide/config"
 	"github.com/rapide-go/rapide/database/query"
 	crypt "github.com/rapide-go/rapide/encryption"

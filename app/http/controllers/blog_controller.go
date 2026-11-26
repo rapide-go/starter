@@ -5,7 +5,7 @@ import (
 	"strings"
 	"time"
 
-	igo "github.com/rapide-go/inertia"
+	igo "github.com/rapide-go/inertia-go"
 	"github.com/rapide-go/rapide/auth"
 	"github.com/rapide-go/rapide/auth/gate"
 	"github.com/rapide-go/rapide/cache"

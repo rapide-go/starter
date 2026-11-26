@@ -3,9 +3,9 @@ module starter
 go 1.27.1
 
 require (
-	github.com/rapide-go/inertia v0.1.0
-	github.com/rapide-go/rapide v0.1.0
-	github.com/rapide-go/watch v0.1.0
+	github.com/rapide-go/inertia-go v0.1.2
+	github.com/rapide-go/rapide v0.1.1
+	github.com/rapide-go/watch v0.1.1
 	modernc.org/sqlite v1.34.5
 )
 

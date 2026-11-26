@@ -1,7 +1,7 @@
 package controllers
 
 import (
-	igo "github.com/rapide-go/inertia"
+	igo "github.com/rapide-go/inertia-go"
 	"github.com/rapide-go/rapide/auth"
 	"github.com/rapide-go/rapide/database/query"
 	"github.com/rapide-go/rapide/http/ctx"

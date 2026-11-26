@@ -3,7 +3,7 @@ package controllers
 import (
 	"strings"
 
-	igo "github.com/rapide-go/inertia"
+	igo "github.com/rapide-go/inertia-go"
 	"github.com/rapide-go/rapide/database/query"
 	"github.com/rapide-go/rapide/http/ctx"
 	"github.com/rapide-go/rapide/http/inertia"
