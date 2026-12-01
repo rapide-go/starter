@@ -10,6 +10,7 @@ func CreateUsersTable() schema.Migration {
 				t.ID()
 				t.String("name")
 				t.String("email").Unique()
+				t.String("role").Default("'member'")
 				t.String("password_hash")
 				t.SoftDeletes()
 				t.Timestamps()

@@ -1,15 +1,8 @@
 package migrations
 
-import (
-	"github.com/rapide-go/rapide"
-	"github.com/rapide-go/rapide/database/schema"
-)
+import "github.com/rapide-go/rapide/database/schema"
 
-func init() {
-	rapide.RegisterMigrations(All()...)
-}
-
-// All returns the ordered list of migrations executed by `go run . migrate` and auto-boot.
+// All returns the ordered list of migrations for the starter application.
 func All() []schema.Migration {
 	return []schema.Migration{
 		CreateUsersTable(),
